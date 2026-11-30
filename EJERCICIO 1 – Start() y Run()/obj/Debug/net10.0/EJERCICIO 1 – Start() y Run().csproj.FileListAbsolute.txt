@@ -1,0 +1,17 @@
+C:\Users\jcosopa\Documents\GitHub\JordiCoso_ACT01_Funcionamiento-hilos-y-procesos\EJERCICIO 1 – Start() y Run()\bin\Debug\net10.0\EJERCICIO 1 – Start() y Run().exe
+C:\Users\jcosopa\Documents\GitHub\JordiCoso_ACT01_Funcionamiento-hilos-y-procesos\EJERCICIO 1 – Start() y Run()\bin\Debug\net10.0\EJERCICIO 1 – Start() y Run().deps.json
+C:\Users\jcosopa\Documents\GitHub\JordiCoso_ACT01_Funcionamiento-hilos-y-procesos\EJERCICIO 1 – Start() y Run()\bin\Debug\net10.0\EJERCICIO 1 – Start() y Run().runtimeconfig.json
+C:\Users\jcosopa\Documents\GitHub\JordiCoso_ACT01_Funcionamiento-hilos-y-procesos\EJERCICIO 1 – Start() y Run()\bin\Debug\net10.0\EJERCICIO 1 – Start() y Run().runtimeconfig.dev.json
+C:\Users\jcosopa\Documents\GitHub\JordiCoso_ACT01_Funcionamiento-hilos-y-procesos\EJERCICIO 1 – Start() y Run()\bin\Debug\net10.0\EJERCICIO 1 – Start() y Run().dll
+C:\Users\jcosopa\Documents\GitHub\JordiCoso_ACT01_Funcionamiento-hilos-y-procesos\EJERCICIO 1 – Start() y Run()\bin\Debug\net10.0\EJERCICIO 1 – Start() y Run().pdb
+C:\Users\jcosopa\Documents\GitHub\JordiCoso_ACT01_Funcionamiento-hilos-y-procesos\EJERCICIO 1 – Start() y Run()\obj\Debug\net10.0\EJERCICIO 1 – Start() y Run().GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jcosopa\Documents\GitHub\JordiCoso_ACT01_Funcionamiento-hilos-y-procesos\EJERCICIO 1 – Start() y Run()\obj\Debug\net10.0\EJERCICIO 1 – Start() y Run().AssemblyInfoInputs.cache
+C:\Users\jcosopa\Documents\GitHub\JordiCoso_ACT01_Funcionamiento-hilos-y-procesos\EJERCICIO 1 – Start() y Run()\obj\Debug\net10.0\EJERCICIO 1 – Start() y Run().AssemblyInfo.cs
+C:\Users\jcosopa\Documents\GitHub\JordiCoso_ACT01_Funcionamiento-hilos-y-procesos\EJERCICIO 1 – Start() y Run()\obj\Debug\net10.0\EJERCICIO 1 – Start() y Run().csproj.CoreCompileInputs.cache
+C:\Users\jcosopa\Documents\GitHub\JordiCoso_ACT01_Funcionamiento-hilos-y-procesos\EJERCICIO 1 – Start() y Run()\obj\Debug\net10.0\EJERCICIO 1 – Start() y Run().sourcelink.json
+C:\Users\jcosopa\Documents\GitHub\JordiCoso_ACT01_Funcionamiento-hilos-y-procesos\EJERCICIO 1 – Start() y Run()\obj\Debug\net10.0\EJERCICIO 1 – Start() y Run().dll
+C:\Users\jcosopa\Documents\GitHub\JordiCoso_ACT01_Funcionamiento-hilos-y-procesos\EJERCICIO 1 – Start() y Run()\obj\Debug\net10.0\refint\EJERCICIO 1 – Start() y Run().dll
+C:\Users\jcosopa\Documents\GitHub\JordiCoso_ACT01_Funcionamiento-hilos-y-procesos\EJERCICIO 1 – Start() y Run()\obj\Debug\net10.0\EJERCICIO 1 – Start() y Run().pdb
+C:\Users\jcosopa\Documents\GitHub\JordiCoso_ACT01_Funcionamiento-hilos-y-procesos\EJERCICIO 1 – Start() y Run()\obj\Debug\net10.0\EJERCICIO 1 – Start() y Run().genruntimeconfig.cache
+C:\Users\jcosopa\Documents\GitHub\JordiCoso_ACT01_Funcionamiento-hilos-y-procesos\EJERCICIO 1 – Start() y Run()\obj\Debug\net10.0\ref\EJERCICIO 1 – Start() y Run().dll
+C:\Users\jcosopa\Documents\GitHub\JordiCoso_ACT01_Funcionamiento-hilos-y-procesos\EJERCICIO 1 – Start() y Run()\obj\Debug\net10.0\EJERCICI.2F02C8C1.Up2Date

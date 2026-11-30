@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "EJERCICIO 1 – Start() y Run()/1.0.0": {
+        "runtime": {
+          "EJERCICIO 1 – Start() y Run().dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "EJERCICIO 1 – Start() y Run()/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
