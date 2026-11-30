@@ -1,0 +1,38 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\jcosopa\\Documents\\GitHub\\JordiCoso_ACT01_Funcionamiento-hilos-y-procesos\\Ejercicio 7 \u2013 Productor y consumidor\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9CE2E0A4-5C5E-4340-BD15-2370A66945E4}|Ejercicio 7 \u2013 Productor y consumidor.csproj|c:\\users\\jcosopa\\documents\\github\\jordicoso_act01_funcionamiento-hilos-y-procesos\\ejercicio 7 \u2013 productor y consumidor\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CE2E0A4-5C5E-4340-BD15-2370A66945E4}|Ejercicio 7 \u2013 Productor y consumidor.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\jcosopa\\Documents\\GitHub\\JordiCoso_ACT01_Funcionamiento-hilos-y-procesos\\Ejercicio 7 \u2013 Productor y consumidor\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\jcosopa\\Documents\\GitHub\\JordiCoso_ACT01_Funcionamiento-hilos-y-procesos\\Ejercicio 7 \u2013 Productor y consumidor\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T18:11:53.895Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
