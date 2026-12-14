@@ -30,7 +30,7 @@
                 int x = datos[sigSal];
                 sigSal = (sigSal + 1) % datos.Length; // (3)
                 ocupados--; // (4)
-                Monitor.PulseAll(cerrojo);
+            //    Monitor.PulseAll(cerrojo);
                 return x;
             }
         }
@@ -40,7 +40,7 @@
     {
         static void Main()
         {
-            Cola buffer = new Cola(3);
+            Cola buffer = new Cola(1);
             long[] suma = new long[2];
             Thread prod = new Thread(() =>
             {
