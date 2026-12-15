@@ -1,41 +1,42 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Text;
+using System.Transactions;
 
 namespace Ejercicio_9._Proyecto_transacciones_bancarias
 {
     class BufferTransacciones
     {
-        private readonly int[] datos;
+        private readonly Transaccion[] datos;
         private int sigEnt, sigSal, ocupados;
         private readonly object cerrojo = new object();
         public BufferTransacciones(int tam)
         {
-            datos = new int[tam];
+            datos = new Transaccion[tam];
         }
-        public void Almacenar(int x)
+        public void Almacenar(Transaccion transaccion)
         {
             lock (cerrojo)
             {
                 while (ocupados == datos.Length)
                     Monitor.Wait(cerrojo);
-                datos[sigEnt] = x;
+                datos[sigEnt] = transaccion;
                 sigEnt = (sigEnt + 1) % datos.Length;
                 ocupados++;
-                Monitor.PulseAll(cerrojo); // (1)
+                Monitor.PulseAll(cerrojo);
             }
         }
-        public int Extraer()
+        public Transaccion Extraer()
         {
             lock (cerrojo)
             {
-                while (ocupados == 0) // (2)
+                while (ocupados == 0)
                     Monitor.Wait(cerrojo);
-                int x = datos[sigSal];
-                sigSal = (sigSal + 1) % datos.Length; // (3)
-                ocupados--; // (4)
-                            //    Monitor.PulseAll(cerrojo);
-                return x;
+                Transaccion transaccion = datos[sigSal];
+                sigSal = (sigSal + 1) % datos.Length;
+                ocupados--;
+                Monitor.PulseAll(cerrojo);
+                return transaccion;
             }
         }
     }
