@@ -3,14 +3,23 @@
 
     internal class Program
     {
+        private const int cantidadTransacciones = 200;
+
+        // Tenemos que hacer 3 ..\ ya que la carpeta de ejecucion esta en bin\debug\net10.0
+        private const string archivoPath = @"..\..\..\ArchivoTransacciones\transacciones.txt";
         static void Main(string[] args)
         {
             Banco banco = new Banco();
             BufferTransacciones buffer = new BufferTransacciones(10);
             Thread[] hilosTrabajadores = new Thread[3];
 
+            /*
             // Creamos la instancia de clase lector
-            Lector lector = new Lector(buffer, banco.Cuentas, hilosTrabajadores.Length, 200);
+            Lector lector = new Lector(buffer, banco.Cuentas, hilosTrabajadores.Length, cantidadTransacciones);
+            */
+
+            // Version leyendo desde archivo
+            LectorArchivo lector = new LectorArchivo(buffer, banco.Cuentas, hilosTrabajadores.Length, archivoPath);
 
             // Creamos un hilo con la funcion Run de la instancia Lector
             Thread hiloLector = new Thread(lector.Run);
