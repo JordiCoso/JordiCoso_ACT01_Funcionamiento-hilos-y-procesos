@@ -29,6 +29,7 @@ namespace Ejercicio_9._Proyecto_transacciones_bancarias
                 CuentaBancaria? origen = transaccion.CuentaOrigen;
                 CuentaBancaria? destino = transaccion.CuentaDestino;
 
+                // En caso de que por algun motivo se cuele un null lo ignora (Seria un aviso que se ha colado)
                 if (origen == null || destino == null)
                 {
                     Monitor.PulseAll(cerrojo);
@@ -38,6 +39,7 @@ namespace Ejercicio_9._Proyecto_transacciones_bancarias
                 int cantidad = transaccion.Cantidad;
 
                 int retiradoSaldo = origen.Saldo - cantidad;
+
                 if (retiradoSaldo < 0)
                 {
                     rechazadas++;

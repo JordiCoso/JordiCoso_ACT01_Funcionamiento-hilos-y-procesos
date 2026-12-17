@@ -8,7 +8,6 @@ namespace Ejercicio_9._Proyecto_transacciones_bancarias
     {// Este otro pibiño las ejecuta con Transferir
         BufferTransacciones buffer;
         Banco banco;
-        private readonly object cerrojo = new object();
         public Trabajador(BufferTransacciones buffer, Banco banco)
         {
             this.buffer = buffer;
@@ -19,6 +18,7 @@ namespace Ejercicio_9._Proyecto_transacciones_bancarias
         {
             Transaccion transaccion;
 
+            // Extrae la transaccion y si no tiene el aviso (-1) envia a transferir
             do
             {
                 transaccion = buffer.Extraer();

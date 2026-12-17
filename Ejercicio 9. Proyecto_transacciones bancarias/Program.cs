@@ -21,13 +21,17 @@
                 hilosTrabajadores[i] = new Thread(new Trabajador(buffer, banco).Run);
             }
 
+            // Iniciamos el hilo Lector
             hiloLector.Start();
 
+            // Iniciamos todos los hilos trabajadores
             foreach (Thread c in hilosTrabajadores)
                 c.Start();
 
+            // Esperamos a que termine de generar las transacciones
             hiloLector.Join();
 
+            // Esperamos a todos los hilos trabajadores
             foreach (Thread c in hilosTrabajadores)
                 c.Join();
 
