@@ -4,7 +4,7 @@ using System.Text;
 
 namespace Ejercicio_9._Proyecto_transacciones_bancarias
 {
-    internal class Banco
+    class Banco
     {
         private readonly Object cerrojo = new Object();
         private CuentaBancaria[] cuentas = new CuentaBancaria[5];
@@ -15,7 +15,7 @@ namespace Ejercicio_9._Proyecto_transacciones_bancarias
         public int Aceptadas { get { return aceptadas; } }
         public int Rechazadas { get { return rechazadas; } }
 
-        Banco()
+        public Banco()
         {
             for (int i = 0; i < cuentas.Length; i++)
             {
@@ -26,8 +26,15 @@ namespace Ejercicio_9._Proyecto_transacciones_bancarias
         {
             lock (cerrojo)
             {
-                CuentaBancaria origen = transaccion.CuentaOrigen;
-                CuentaBancaria destino = transaccion.CuentaDestino;
+                CuentaBancaria? origen = transaccion.CuentaOrigen;
+                CuentaBancaria? destino = transaccion.CuentaDestino;
+
+                if (origen == null || destino == null)
+                {
+                    Monitor.PulseAll(cerrojo);
+                    return;
+                }
+
                 int cantidad = transaccion.Cantidad;
 
                 int retiradoSaldo = origen.Saldo - cantidad;
