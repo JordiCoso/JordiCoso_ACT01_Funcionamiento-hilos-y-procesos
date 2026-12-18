@@ -30,7 +30,7 @@
                 int x = datos[sigSal];
                 sigSal = (sigSal + 1) % datos.Length; // (3)
                 ocupados--; // (4)
-            //    Monitor.PulseAll(cerrojo);
+                Monitor.PulseAll(cerrojo);
                 return x;
             }
         }
